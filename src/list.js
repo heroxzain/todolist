@@ -14,4 +14,12 @@ export default class List {
   removeTodo(index) {
     this.todos.splice(index, 1);
   }
+
+  renameList(newName) {
+    this.name = newName;
+  }
+
+  getTodos() {
+    return this.todos;
+  }
 }
